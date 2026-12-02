@@ -44,7 +44,7 @@ flowchart LR
     style D fill:#fff3e0,stroke:#ef6c00,stroke-width:2px,color:#1a1a1a
     style DB fill:#e8eaf6,stroke:#283593,stroke-width:2px,color:#1a1a1a
 ```
-```
+
 
 ---
 
@@ -214,7 +214,7 @@ var result = db.Satıss
  ┃ ┣ 📜 IlacDbContext.cs                # Ana DbContext & Fluent API kısıtlamaları
  ┃ ┗ 📜 HastaDbContext.cs               # Yardımcı DbContext sınıfı
  ┗ 📜 App.config                        # SQL Server ConnectionString yapılandırması
-```
+
 
 ---
 
