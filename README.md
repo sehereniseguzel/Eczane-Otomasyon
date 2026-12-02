@@ -44,18 +44,81 @@ flowchart LR
     style D fill:#fff3e0,stroke:#ef6c00,stroke-width:2px,color:#1a1a1a
     style DB fill:#e8eaf6,stroke:#283593,stroke-width:2px,color:#1a1a1a
 ```
-🖥️ Ekran Vitrini
-1️⃣ Ana Ekran & İlaç Yönetimi (Form1)
-Uygulama başlatıldığında veritabanındaki tüm ilaçlar otomatik listelenir. Tablodan seçilen herhangi bir satır (CellClick), düzenleme kutularına anında aktarılır.
+```
 
-2️⃣ Hasta Kayıt & İlaç Eşleştirme (Form_Hasta)
-Hastaların iletişim bilgileri kaydedilirken veritabanındaki mevcut ilaçlar ComboBox bileşenine dinamik olarak yüklenir ve hasta ile ilişkilendirilir.
+---
 
-3️⃣ Satış Operasyonları & İstatistik Paneli (Form_satıs)
+## 🖥️ Ekran Vitrini
+
+### 1️⃣ Ana Ekran & İlaç Yönetimi (`Form1`)
+Uygulama başlatıldığında veritabanındaki tüm ilaçlar otomatik listelenir. Tablodan seçilen herhangi bir satır (`CellClick`), düzenleme kutularına anında aktarılır.
+
+<table>
+  <tr>
+    <td width="62%">
+      <img src="screenshots/form_ilac.svg" alt="Form1 İlaç Yönetimi" />
+    </td>
+    <td width="38%" valign="top">
+      <h4>Öne Çıkan Yetenekler</h4>
+      <ul>
+        <li><b>Otomatik Açılış Yüklemesi:</b> Form açılır açılmaz mevcut envanteri çeker.</li>
+        <li><b>Temiz Tablo Görünümü:</b> <code>ilac_id</code> ve ilişkisel navigasyon kolonları gizlenir, yalnızca okunabilir başlıklar gösterilir.</li>
+        <li><b>Güvenli Silme:</b> Onay penceresi (<code>DialogResult.Yes</code>) olmadan kayıt silinmez.</li>
+        <li><b>Detaylı Hata İzleme:</b> <code>DbUpdateException</code> ve iç hata zinciri yakalanır.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 2️⃣ Hasta Kayıt & İlaç Eşleştirme (`Form_Hasta`)
+Hastaların iletişim bilgileri kaydedilirken veritabanındaki mevcut ilaçlar `ComboBox` bileşenine dinamik olarak yüklenir ve hasta ile ilişkilendirilir.
+
+<table>
+  <tr>
+    <td width="38%" valign="top">
+      <h4>Öne Çıkan Yetenekler</h4>
+      <ul>
+        <li><b>Giriş Doğrulama:</b> Ad-soyad, telefon veya ilaç seçimi boş bırakıldığında uyarı verir.</li>
+        <li><b>İlişkisel Çözümleme:</b> Tabloda ID yerine doğrudan hastanın kullandığı ilacın adı listelenir.</li>
+        <li><b>Akıllı Satır Seçimi:</b> Listeden bir hastaya tıklandığında ilgili ilacı <code>ComboBox</code> içinde otomatik seçer.</li>
+      </ul>
+    </td>
+    <td width="62%">
+      <img src="screenshots/form_hasta.svg" alt="Form Hasta Kayıt" />
+    </td>
+  </tr>
+</table>
+
+---
+
+### 3️⃣ Satış Operasyonları & İstatistik Paneli (`Form_satıs`)
 Hasta ve ilaç seçimi yapıldığı anda birim fiyat veritabanından okunur; adet girildiği saniye toplam tutar otomatik hesaplanır.
 
-🗄️ Veritabanı Mimarisi
-Proje Code First yaklaşımıyla tasarlanmıştır. IlacDbContext içerisinde tanımlanan WillCascadeOnDelete(false) kuralları sayesinde, geçmiş satışı bulunan bir hasta veya ilacın silinmesi durumunda veri tutarsızlığı oluşması engellenir.
+<table>
+  <tr>
+    <td width="62%">
+      <img src="screenshots/form_satis.svg" alt="Form Satış ve İstatistik" />
+    </td>
+    <td width="38%" valign="top">
+      <h4>Öne Çıkan Yetenekler</h4>
+      <ul>
+        <li><b>Anlık Tutar Hesabı:</b> <code>txt_adet_TextChanged</code> olayı ile her tuş vuruşunda <code>Birim Fiyat × Adet</code> güncellenir.</li>
+        <li><b>Eager Loading (<code>Include</code>):</b> Satış geçmişi hasta ve ilaç adlarıyla tek sorguda birleştirilir.</li>
+        <li><b>Canlı İstatistikler:</b> Alt paneldeki radyo butonlarıyla en çok ilaç alan ve en yüksek harcama yapan hastalar anlık hesaplanır.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🗄️ Veritabanı Mimarisi
+
+Proje **Code First** yaklaşımıyla tasarlanmıştır. `IlacDbContext` içerisinde tanımlanan `WillCascadeOnDelete(false)` kuralları sayesinde, geçmiş satışı bulunan bir hasta veya ilacın silinmesi durumunda veri tutarsızlığı oluşması engellenir.
+
+```mermaid
 erDiagram
     ILAC_TABLOSU ||--o{ SATIS_TABLOSU : "satılır"
     HASTA_TABLOSU ||--o{ SATIS_TABLOSU : "satın alır"
@@ -92,15 +155,34 @@ erDiagram
         int Hasta_id FK
         int Ilac_id FK
     }
-    
-📊 LINQ İstatistik Motoru
-Form_satıs alt panelindeki İstatistikler bölümünde çalışan dinamik gruplama sorguları:
+```
+
+---
+
+## 📊 LINQ İstatistik Motoru
+
+`Form_satıs` alt panelindeki **İstatistikler** bölümünde çalışan dinamik gruplama sorguları:
+
+<details>
+<summary><b>🔍 Sorgu 1: En çok kim kaç ilaç almış? (Tıkla ve İncele)</b></summary>
+
+```csharp
 var result = db.Satıss
     .GroupBy(s => new { s.Hasta.hasta_id, s.Hasta.hasta_AdıSoyadı })
     .Select(g => new
     {
         FullName = g.Key.hasta_AdıSoyadı,
         TotalCount = g.Sum(s => s.adet)
+    })
+    .OrderByDescending(x => x.TotalCount)
+    .FirstOrDefault();
+```
+</details>
+
+<details>
+<summary><b>🔍 Sorgu 2: En çok ilacı kim ne kadara almış? (Tıkla ve İncele)</b></summary>
+
+```csharp
 var result = db.Satıss
     .GroupBy(s => new { s.Hasta.hasta_id, s.Hasta.hasta_AdıSoyadı })
     .Select(g => new
@@ -110,9 +192,14 @@ var result = db.Satıss
     })
     .OrderByDescending(x => x.TotalPrice)
     .FirstOrDefault();
+```
+</details>
 
-📂 Proje Mimarisi
+---
 
+## 📂 Proje Mimarisi
+
+```text
 📦 Eczane_Otomasyon
  ┣ 📂 Forms
  ┃ ┣ 📜 Form1.cs & Designer.cs          # İlaç CRUD & Ana Navigasyon Merkezi
@@ -127,14 +214,17 @@ var result = db.Satıss
  ┃ ┣ 📜 IlacDbContext.cs                # Ana DbContext & Fluent API kısıtlamaları
  ┃ ┗ 📜 HastaDbContext.cs               # Yardımcı DbContext sınıfı
  ┗ 📜 App.config                        # SQL Server ConnectionString yapılandırması
+```
 
-🚀 Hızlı Kurulum
-1.Repoyu klonlayın:
-git clone https://github.com/sehereniseguzel/Eczane-Otomasyon.git
-2.Çözümü açın: Eczane Otomasyon.sln dosyasını Visual Studio ile başlatın.
-3.Bağımlılıkları yükleyin: NuGet Package Manager üzerinden EntityFramework paketini geri yükleyin.
-4.Veritabanı ayarını yapın: App.config içindeki IlacDbContext bağlantı dizesini kendi yerel SQL Server / LocalDB adresinize göre düzenleyin.
-5.Veritabanını oluşturun ve çalıştırın: Package Manager Console ekranında Update-Database komutunu çalıştırıp F5 ile uygulamayı başlatın.
-    })
-    .OrderByDescending(x => x.TotalCount)
-    .FirstOrDefault();
+---
+
+## 🚀 Hızlı Kurulum
+
+1. **Repoyu klonlayın:**
+   ```bash
+   git clone https://github.com/sehereniseguzel/Eczane-Otomasyon.git
+   ```
+2. **Çözümü açın:** `Eczane Otomasyon.sln` dosyasını Visual Studio ile başlatın.
+3. **Bağımlılıkları yükleyin:** *NuGet Package Manager* üzerinden `EntityFramework` paketini geri yükleyin.
+4. **Veritabanı ayarını yapın:** `App.config` içindeki `IlacDbContext` bağlantı dizesini kendi yerel SQL Server / LocalDB adresinize göre düzenleyin.
+5. **Veritabanını oluşturun ve çalıştırın:** *Package Manager Console* ekranında `Update-Database` komutunu çalıştırıp `F5` ile uygulamayı başlatın.
