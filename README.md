@@ -199,24 +199,23 @@ var result = db.Satıss
 ## 📂 Proje Mimarisi
 
 ```text
-📦 Eczane_Otomasyon
- ┣ 📂 Forms
- ┃ ┣ 📜 Form1.cs & Designer.cs          # İlaç CRUD & Ana Navigasyon Merkezi
- ┃ ┣ 📜 Form_Hasta.cs & Designer.cs     # Hasta Kayıt & Dinamik İlaç Eşleştirme
- ┃ ┗ 📜 Form_satıs.cs & Designer.cs     # Otomatik Tutar Hesaplamalı Satış & İstatistik
- ┣ 📂 Models (Entities)
- ┃ ┣ 📜 Ilac.cs                         # Ilac_Tablosu şeması
- ┃ ┣ 📜 Hasta.cs                        # Hasta_Tablosu şeması
- ┃ ┣ 📜 Satıs.cs                        # Satıs_Tablosu şeması
- ┃ ┗ 📜 IlacHasta.cs                    # Çoka-çok ara tablo modeli
- ┣ 📂 Data
- ┃ ┣ 📜 IlacDbContext.cs                # Ana DbContext & Fluent API kısıtlamaları
- ┃ ┗ 📜 HastaDbContext.cs               # Yardımcı DbContext sınıfı
- ┗ 📜 App.config                        # SQL Server ConnectionString yapılandırması
+Eczane_Otomasyon/
+├── Forms/
+│   ├── Form1.cs & Designer.cs        # İlaç CRUD & Ana Navigasyon Merkezi
+│   ├── Form_Hasta.cs & Designer.cs   # Hasta Kayıt & Dinamik İlaç Eşleştirme
+│   └── Form_satıs.cs & Designer.cs   # Otomatik Tutar Hesaplamalı Satış & İstatistik
+├── Models/
+│   ├── Ilac.cs                       # Ilac_Tablosu şeması
+│   ├── Hasta.cs                      # Hasta_Tablosu şeması
+│   ├── Satıs.cs                      # Satıs_Tablosu şeması
+│   └── IlacHasta.cs                  # Çoka-çok ara tablo modeli
+├── Data/
+│   ├── IlacDbContext.cs              # Ana DbContext & Fluent API kısıtlamaları
+│   └── HastaDbContext.cs             # Yardımcı DbContext sınıfı
+└── App.config                        # SQL Server ConnectionString yapılandırması
 ```
 
 ---
-
 ## 🚀 Hızlı Kurulum
 
 1. **Repoyu klonlayın:** `git clone https://github.com/sehereniseguzel/Eczane-Otomasyon.git`
