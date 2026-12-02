@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="540" viewBox="0 0 800 540">
+  <rect width="800" height="540" rx="12" fill="#fdf6f6" stroke="#cd5c5c" stroke-width="2" />
+  <rect width="800" height="36" rx="12" fill="#cd5c5c" />
+  <text x="20" y="23" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="16" fill="#fff">Form_satıs - Satış İşlemleri ve LINQ İstatistik Paneli</text>
+  <rect x="25" y="50" width="510" height="195" rx="8" fill="#ffe4e1" stroke="#f08080" />
+  <rect x="38" y="60" width="170" height="22" rx="3" fill="#f08080" />
+  <text x="44" y="76" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="12" fill="#000">HASTA ADI-SOYADI:</text>
+  <rect x="220" y="60" width="295" height="22" rx="3" fill="#fff" />
+  <text x="228" y="75" font-family="Times New Roman, serif" font-size="12" fill="#333">Ayşe Yılmaz ▼</text>
+  <rect x="38" y="90" width="170" height="22" rx="3" fill="#f08080" />
+  <text x="44" y="106" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="12" fill="#000">İLAÇ SEÇİMİ:</text>
+  <rect x="220" y="90" width="295" height="22" rx="3" fill="#fff" />
+  <text x="228" y="105" font-family="Times New Roman, serif" font-size="12" fill="#333">Parol 500 mg Tablet ▼</text>
+  <rect x="38" y="120" width="170" height="22" rx="3" fill="#f08080" />
+  <text x="44" y="136" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="12" fill="#000">ADET / FİYAT:</text>
+  <rect x="220" y="120" width="135" height="22" rx="3" fill="#fff" />
+  <text x="228" y="135" font-family="Times New Roman, serif" font-size="12" fill="#333">3 Adet</text>
+  <rect x="365" y="120" width="150" height="22" rx="3" fill="#fff" />
+  <text x="373" y="135" font-family="Times New Roman, serif" font-size="12" fill="#333">85,50 TL</text>
+  <rect x="38" y="150" width="170" height="22" rx="3" fill="#f08080" />
+  <text x="44" y="166" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="12" fill="#000">TOPLAM TUTAR:</text>
+  <rect x="220" y="150" width="295" height="22" rx="3" fill="#fff" />
+  <text x="228" y="165" font-family="Times New Roman, serif" font-weight="bold" font-size="12" fill="#b22222">256,50 TL (Otomatik Hesaplanan)</text>
+  <rect x="38" y="180" width="170" height="22" rx="3" fill="#f08080" />
+  <text x="44" y="196" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="12" fill="#000">TARİH:</text>
+  <rect x="220" y="180" width="295" height="22" rx="3" fill="#fff" />
+  <text x="228" y="195" font-family="Times New Roman, serif" font-size="12" fill="#333">02.12.2026 ▼</text>
+  <rect x="555" y="50" width="220" height="195" rx="8" fill="#cd5c5c" />
+  <text x="568" y="70" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="12" fill="#000">FORMLAR ARASI GEÇİŞ</text>
+  <rect x="595" y="85" width="140" height="60" rx="6" fill="#ffe4e1" />
+  <text x="665" y="120" text-anchor="middle" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="13" fill="#000">FORM İLAÇ</text>
+  <rect x="595" y="160" width="140" height="60" rx="6" fill="#ffe4e1" />
+  <text x="665" y="195" text-anchor="middle" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="13" fill="#000">FORM HASTA</text>
+  <rect x="25" y="258" width="510" height="145" rx="6" fill="#ffe4e1" stroke="#cd5c5c" />
+  <rect x="25" y="258" width="510" height="26" rx="6" fill="#f5c6cb" />
+  <text x="40" y="276" font-family="Times New Roman, serif" font-weight="bold" font-size="12" fill="#000">Hasta</text>
+  <text x="150" y="276" font-family="Times New Roman, serif" font-weight="bold" font-size="12" fill="#000">İlaç</text>
+  <text x="275" y="276" font-family="Times New Roman, serif" font-weight="bold" font-size="12" fill="#000">Adet</text>
+  <text x="335" y="276" font-family="Times New Roman, serif" font-weight="bold" font-size="12" fill="#000">Toplam</text>
+  <text x="430" y="276" font-family="Times New Roman, serif" font-weight="bold" font-size="12" fill="#000">Tarih</text>
+  <text x="40" y="302" font-family="Times New Roman, serif" font-size="12" fill="#222">Ayşe Yılmaz</text>
+  <text x="150" y="302" font-family="Times New Roman, serif" font-size="12" fill="#222">Parol 500 mg</text>
+  <text x="275" y="302" font-family="Times New Roman, serif" font-size="12" fill="#222">3</text>
+  <text x="335" y="302" font-family="Times New Roman, serif" font-size="12" fill="#222">256,50 ₺</text>
+  <text x="430" y="302" font-family="Times New Roman, serif" font-size="12" fill="#222">02.12.2026</text>
+  <rect x="595" y="258" width="140" height="42" rx="6" fill="#cd5c5c" />
+  <text x="665" y="284" text-anchor="middle" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="14" fill="#000">EKLE</text>
+  <rect x="595" y="309" width="140" height="42" rx="6" fill="#cd5c5c" />
+  <text x="665" y="335" text-anchor="middle" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="14" fill="#000">LİSTELE</text>
+  <rect x="595" y="360" width="140" height="42" rx="6" fill="#cd5c5c" />
+  <text x="665" y="386" text-anchor="middle" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="14" fill="#000">SİL</text>
+  <rect x="25" y="415" width="750" height="105" rx="8" fill="#ffe4e1" stroke="#cd5c5c" stroke-width="1.5" />
+  <text x="40" y="435" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="13" fill="#000">İSTATİSTİKLER (LINQ GroupBy Analizi)</text>
+  <circle cx="55" cy="462" r="6" fill="#cd5c5c" />
+  <text x="70" y="467" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="13" fill="#000">En çok kim kaç ilaç almış?</text>
+  <text x="70" y="495" font-family="Times New Roman, serif" font-weight="bold" font-size="13" fill="#8b0000">→ Ayşe Yılmaz 12 adet ilaç almış</text>
+  <circle cx="415" cy="462" r="6" fill="#fff" stroke="#cd5c5c" stroke-width="2" />
+  <text x="430" y="467" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="13" fill="#000">En çok ilacı kim ne kadara almış?</text>
+  <text x="430" y="495" font-family="Times New Roman, serif" font-weight="bold" font-size="13" fill="#8b0000">→ Ayşe Yılmaz 1.420,00 TL</text>
+</svg>
