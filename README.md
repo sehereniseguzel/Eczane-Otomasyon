@@ -194,7 +194,7 @@ var result = db.Satıss
     .FirstOrDefault();
 ```
 </details>
----
+
 
 ## 📂 Proje Mimarisi
 
@@ -215,7 +215,7 @@ Eczane_Otomasyon/
 └── App.config                        # SQL Server ConnectionString yapılandırması
 ```
 
----
+
 ## 🚀 Hızlı Kurulum
 
 1. **Repoyu klonlayın:** `git clone https://github.com/sehereniseguzel/Eczane-Otomasyon.git`
