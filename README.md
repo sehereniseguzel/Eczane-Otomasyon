@@ -214,8 +214,7 @@ var result = db.Satıss
  ┃ ┣ 📜 IlacDbContext.cs                # Ana DbContext & Fluent API kısıtlamaları
  ┃ ┗ 📜 HastaDbContext.cs               # Yardımcı DbContext sınıfı
  ┗ 📜 App.config                        # SQL Server ConnectionString yapılandırması
-
-
+```
 ---
 
 ## 🚀 Hızlı Kurulum
