@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" rx="12" fill="#f7f1f1" stroke="#bc8f8f" stroke-width="2" />
+  <rect width="800" height="36" rx="12" fill="#bc8f8f" />
+  <text x="20" y="23" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="16" fill="#fff">Form_Hasta - Hasta Kayıt ve İlaç Eşleştirme Paneli</text>
+  <rect x="25" y="55" width="490" height="175" rx="8" fill="#bc8f8f" />
+  <text x="38" y="75" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="13" fill="#000">HASTA KAYIT</text>
+  <text x="40" y="108" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="14" fill="#000">HASTA ADI-SOYADI:</text>
+  <rect x="225" y="90" width="270" height="26" rx="4" fill="#fff" />
+  <text x="235" y="108" font-family="Times New Roman, serif" font-size="13" fill="#444">Ayşe Yılmaz</text>
+  <text x="40" y="148" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="14" fill="#000">TELEFON NUMARASI:</text>
+  <rect x="225" y="130" width="270" height="26" rx="4" fill="#fff" />
+  <text x="235" y="148" font-family="Times New Roman, serif" font-size="13" fill="#444">0555 123 45 67</text>
+  <text x="40" y="188" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="14" fill="#000">İLAÇ ADI (ComboBox):</text>
+  <rect x="225" y="170" width="270" height="26" rx="4" fill="#fff" />
+  <text x="235" y="188" font-family="Times New Roman, serif" font-size="13" fill="#444">Parol 500 mg Tablet ▼</text>
+  <rect x="540" y="55" width="235" height="175" rx="8" fill="#bc8f8f" />
+  <text x="552" y="75" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="12" fill="#000">FORMLAR ARASI GEÇİŞ</text>
+  <rect x="585" y="90" width="145" height="55" rx="6" fill="#fff" />
+  <text x="657" y="122" text-anchor="middle" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="14" fill="#000">FORM İLAÇ</text>
+  <rect x="585" y="158" width="145" height="55" rx="6" fill="#fff" />
+  <text x="657" y="190" text-anchor="middle" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="14" fill="#000">FORM SATIŞ</text>
+  <rect x="25" y="250" width="490" height="225" rx="6" fill="#bc8f8f" />
+  <rect x="25" y="250" width="490" height="30" rx="6" fill="#a57777" />
+  <text x="45" y="270" font-family="Times New Roman, serif" font-weight="bold" font-size="13" fill="#fff">Adı Soyadı</text>
+  <text x="205" y="270" font-family="Times New Roman, serif" font-weight="bold" font-size="13" fill="#fff">Telefon</text>
+  <text x="365" y="270" font-family="Times New Roman, serif" font-weight="bold" font-size="13" fill="#fff">İlaç Adı</text>
+  <text x="45" y="298" font-family="Times New Roman, serif" font-size="13" fill="#fff">Ayşe Yılmaz</text>
+  <text x="205" y="298" font-family="Times New Roman, serif" font-size="13" fill="#fff">0555 123 45 67</text>
+  <text x="365" y="298" font-family="Times New Roman, serif" font-size="13" fill="#fff">Parol 500 mg</text>
+  <rect x="585" y="248" width="145" height="48" rx="6" fill="#bc8f8f" />
+  <text x="657" y="277" text-anchor="middle" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="14" fill="#fff">LİSTELE</text>
+  <rect x="585" y="305" width="145" height="48" rx="6" fill="#bc8f8f" />
+  <text x="657" y="334" text-anchor="middle" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="14" fill="#fff">SİL</text>
+  <rect x="585" y="362" width="145" height="48" rx="6" fill="#bc8f8f" />
+  <text x="657" y="391" text-anchor="middle" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="14" fill="#fff">EKLE</text>
+  <rect x="585" y="419" width="145" height="48" rx="6" fill="#bc8f8f" />
+  <text x="657" y="448" text-anchor="middle" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="14" fill="#fff">GÜNCELLE</text>
+</svg>
