@@ -43,3 +43,97 @@ flowchart LR
     style C fill:#fce4ec,stroke:#ad1457,stroke-width:2px,color:#1a1a1a
     style D fill:#fff3e0,stroke:#ef6c00,stroke-width:2px,color:#1a1a1a
     style DB fill:#e8eaf6,stroke:#283593,stroke-width:2px,color:#1a1a1a
+🖥️ Ekran Vitrini
+1️⃣ Ana Ekran & İlaç Yönetimi (Form1)
+Uygulama başlatıldığında veritabanındaki tüm ilaçlar otomatik listelenir. Tablodan seçilen herhangi bir satır (CellClick), düzenleme kutularına anında aktarılır.
+
+2️⃣ Hasta Kayıt & İlaç Eşleştirme (Form_Hasta)
+Hastaların iletişim bilgileri kaydedilirken veritabanındaki mevcut ilaçlar ComboBox bileşenine dinamik olarak yüklenir ve hasta ile ilişkilendirilir.
+
+3️⃣ Satış Operasyonları & İstatistik Paneli (Form_satıs)
+Hasta ve ilaç seçimi yapıldığı anda birim fiyat veritabanından okunur; adet girildiği saniye toplam tutar otomatik hesaplanır.
+
+🗄️ Veritabanı Mimarisi
+Proje Code First yaklaşımıyla tasarlanmıştır. IlacDbContext içerisinde tanımlanan WillCascadeOnDelete(false) kuralları sayesinde, geçmiş satışı bulunan bir hasta veya ilacın silinmesi durumunda veri tutarsızlığı oluşması engellenir.
+erDiagram
+    ILAC_TABLOSU ||--o{ SATIS_TABLOSU : "satılır"
+    HASTA_TABLOSU ||--o{ SATIS_TABLOSU : "satın alır"
+    ILAC_TABLOSU ||--o{ HASTA_TABLOSU : "tanımlanır"
+    HASTA_TABLOSU ||--o{ ILACHASTA_TABLOSU : "ilişkilendirilir"
+    ILAC_TABLOSU ||--o{ ILACHASTA_TABLOSU : "ilişkilendirilir"
+
+    ILAC_TABLOSU {
+        int ilac_id PK
+        string ilac_adı
+        string barkod_no
+        decimal fiyat
+    }
+
+    HASTA_TABLOSU {
+        int hasta_id PK
+        string hasta_AdıSoyadı
+        string hasta_telefonNo
+        int Ilac_id FK
+    }
+
+    SATIS_TABLOSU {
+        int satıs_id PK
+        int hasta_id FK
+        int ilac_id FK
+        int adet
+        decimal fiyat
+        decimal toplam_tutar
+        datetime tarih
+    }
+
+    ILACHASTA_TABLOSU {
+        int IlacHasta_id PK
+        int Hasta_id FK
+        int Ilac_id FK
+    }
+    
+📊 LINQ İstatistik Motoru
+Form_satıs alt panelindeki İstatistikler bölümünde çalışan dinamik gruplama sorguları:
+var result = db.Satıss
+    .GroupBy(s => new { s.Hasta.hasta_id, s.Hasta.hasta_AdıSoyadı })
+    .Select(g => new
+    {
+        FullName = g.Key.hasta_AdıSoyadı,
+        TotalCount = g.Sum(s => s.adet)
+var result = db.Satıss
+    .GroupBy(s => new { s.Hasta.hasta_id, s.Hasta.hasta_AdıSoyadı })
+    .Select(g => new
+    {
+        FullName = g.Key.hasta_AdıSoyadı,
+        TotalPrice = g.Sum(s => s.toplam_tutar)
+    })
+    .OrderByDescending(x => x.TotalPrice)
+    .FirstOrDefault();
+
+📂 Proje Mimarisi
+
+📦 Eczane_Otomasyon
+ ┣ 📂 Forms
+ ┃ ┣ 📜 Form1.cs & Designer.cs          # İlaç CRUD & Ana Navigasyon Merkezi
+ ┃ ┣ 📜 Form_Hasta.cs & Designer.cs     # Hasta Kayıt & Dinamik İlaç Eşleştirme
+ ┃ ┗ 📜 Form_satıs.cs & Designer.cs     # Otomatik Tutar Hesaplamalı Satış & İstatistik
+ ┣ 📂 Models (Entities)
+ ┃ ┣ 📜 Ilac.cs                         # Ilac_Tablosu şeması
+ ┃ ┣ 📜 Hasta.cs                        # Hasta_Tablosu şeması
+ ┃ ┣ 📜 Satıs.cs                        # Satıs_Tablosu şeması
+ ┃ ┗ 📜 IlacHasta.cs                    # Çoka-çok ara tablo modeli
+ ┣ 📂 Data
+ ┃ ┣ 📜 IlacDbContext.cs                # Ana DbContext & Fluent API kısıtlamaları
+ ┃ ┗ 📜 HastaDbContext.cs               # Yardımcı DbContext sınıfı
+ ┗ 📜 App.config                        # SQL Server ConnectionString yapılandırması
+
+🚀 Hızlı Kurulum
+1.Repoyu klonlayın:
+git clone https://github.com/sehereniseguzel/Eczane-Otomasyon.git
+2.Çözümü açın: Eczane Otomasyon.sln dosyasını Visual Studio ile başlatın.
+3.Bağımlılıkları yükleyin: NuGet Package Manager üzerinden EntityFramework paketini geri yükleyin.
+4.Veritabanı ayarını yapın: App.config içindeki IlacDbContext bağlantı dizesini kendi yerel SQL Server / LocalDB adresinize göre düzenleyin.
+5.Veritabanını oluşturun ve çalıştırın: Package Manager Console ekranında Update-Database komutunu çalıştırıp F5 ile uygulamayı başlatın.
+    })
+    .OrderByDescending(x => x.TotalCount)
+    .FirstOrDefault();
