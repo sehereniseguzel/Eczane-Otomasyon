@@ -194,7 +194,6 @@ var result = db.Satıss
     .FirstOrDefault();
 ```
 </details>
-
 ---
 
 ## 📂 Proje Mimarisi
@@ -215,14 +214,12 @@ var result = db.Satıss
  ┃ ┗ 📜 HastaDbContext.cs               # Yardımcı DbContext sınıfı
  ┗ 📜 App.config                        # SQL Server ConnectionString yapılandırması
 ```
+
 ---
 
 ## 🚀 Hızlı Kurulum
 
-1. **Repoyu klonlayın:**
-   ```bash
-   git clone https://github.com/sehereniseguzel/Eczane-Otomasyon.git
-   ```
+1. **Repoyu klonlayın:** `git clone https://github.com/sehereniseguzel/Eczane-Otomasyon.git`
 2. **Çözümü açın:** `Eczane Otomasyon.sln` dosyasını Visual Studio ile başlatın.
 3. **Bağımlılıkları yükleyin:** *NuGet Package Manager* üzerinden `EntityFramework` paketini geri yükleyin.
 4. **Veritabanı ayarını yapın:** `App.config` içindeki `IlacDbContext` bağlantı dizesini kendi yerel SQL Server / LocalDB adresinize göre düzenleyin.
