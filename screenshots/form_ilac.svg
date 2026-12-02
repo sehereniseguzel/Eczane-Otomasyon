@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" rx="12" fill="#f8f4f6" stroke="#d8bfd8" stroke-width="2" />
+  <rect width="800" height="36" rx="12" fill="#d8bfd8" />
+  <text x="20" y="23" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="16" fill="#1a1a1a">Form1 - İlaç Yönetim Paneli (Eczane_Otomasyon)</text>
+  <rect x="25" y="55" width="430" height="175" rx="8" fill="#ffe4e1" stroke="#bc8f8f" stroke-width="1.5" />
+  <text x="38" y="75" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="14" fill="#000">İLAÇ EKLE / GÜNCELLE / SİL</text>
+  <text x="45" y="108" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="14" fill="#000">İLAÇ ADI:</text>
+  <rect x="195" y="90" width="230" height="26" rx="4" fill="#fff" stroke="#ccc" />
+  <text x="205" y="108" font-family="Times New Roman, serif" font-size="13" fill="#555">Parol 500 mg Tablet</text>
+  <text x="45" y="148" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="14" fill="#000">BARKOD NO:</text>
+  <rect x="195" y="130" width="230" height="26" rx="4" fill="#fff" stroke="#ccc" />
+  <text x="205" y="148" font-family="Times New Roman, serif" font-size="13" fill="#555">8699525010012</text>
+  <text x="45" y="188" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="14" fill="#000">FİYATI:</text>
+  <rect x="195" y="170" width="230" height="26" rx="4" fill="#fff" stroke="#ccc" />
+  <text x="205" y="188" font-family="Times New Roman, serif" font-size="13" fill="#555">85,50</text>
+  <rect x="480" y="55" width="295" height="175" rx="8" fill="#ffe4e1" stroke="#bc8f8f" stroke-width="1.5" />
+  <text x="495" y="75" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="14" fill="#000">Formlar Arası Geçiş</text>
+  <rect x="500" y="98" width="115" height="85" rx="6" fill="#d8bfd8" stroke="#9b7b9b" />
+  <text x="557" y="145" text-anchor="middle" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="14" fill="#000">FORM SATIŞ</text>
+  <rect x="635" y="98" width="115" height="85" rx="6" fill="#d8bfd8" stroke="#9b7b9b" />
+  <text x="692" y="145" text-anchor="middle" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="14" fill="#000">FORM HASTA</text>
+  <rect x="25" y="250" width="430" height="225" rx="6" fill="#ffe4e1" stroke="#bc8f8f" stroke-width="1.5" />
+  <rect x="25" y="250" width="430" height="30" rx="6" fill="#f3cfd3" />
+  <text x="45" y="270" font-family="Times New Roman, serif" font-weight="bold" font-size="13" fill="#000">İlaç Adı</text>
+  <text x="195" y="270" font-family="Times New Roman, serif" font-weight="bold" font-size="13" fill="#000">İlaç Barkod Numarası</text>
+  <text x="365" y="270" font-family="Times New Roman, serif" font-weight="bold" font-size="13" fill="#000">İlaç Fiyatı</text>
+  <line x1="25" y1="305" x2="455" y2="305" stroke="#e5b8bd" />
+  <text x="45" y="298" font-family="Times New Roman, serif" font-size="13" fill="#222">Parol 500 mg</text>
+  <text x="195" y="298" font-family="Times New Roman, serif" font-size="13" fill="#222">8699525010012</text>
+  <text x="365" y="298" font-family="Times New Roman, serif" font-size="13" fill="#222">85,50 ₺</text>
+  <line x1="25" y1="330" x2="455" y2="330" stroke="#e5b8bd" />
+  <text x="45" y="323" font-family="Times New Roman, serif" font-size="13" fill="#222">Majezik 100 mg</text>
+  <text x="195" y="323" font-family="Times New Roman, serif" font-size="13" fill="#222">8699546090145</text>
+  <text x="365" y="323" font-family="Times New Roman, serif" font-size="13" fill="#222">142,00 ₺</text>
+  <rect x="485" y="265" width="135" height="65" rx="6" fill="#d8bfd8" stroke="#9b7b9b" />
+  <text x="552" y="303" text-anchor="middle" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="15" fill="#000">EKLE</text>
+  <rect x="640" y="265" width="135" height="65" rx="6" fill="#d8bfd8" stroke="#9b7b9b" />
+  <text x="707" y="303" text-anchor="middle" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="15" fill="#000">SİL</text>
+  <rect x="485" y="350" width="135" height="65" rx="6" fill="#d8bfd8" stroke="#9b7b9b" />
+  <text x="552" y="388" text-anchor="middle" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="15" fill="#000">LİSTELE</text>
+  <rect x="640" y="350" width="135" height="65" rx="6" fill="#d8bfd8" stroke="#9b7b9b" />
+  <text x="707" y="388" text-anchor="middle" font-family="Times New Roman, serif" font-weight="bold" font-style="italic" font-size="15" fill="#000">GÜNCELLE</text>
+</svg>
