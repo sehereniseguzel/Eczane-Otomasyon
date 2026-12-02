@@ -43,6 +43,7 @@ flowchart LR
     style C fill:#fce4ec,stroke:#ad1457,stroke-width:2px,color:#1a1a1a
     style D fill:#fff3e0,stroke:#ef6c00,stroke-width:2px,color:#1a1a1a
     style DB fill:#e8eaf6,stroke:#283593,stroke-width:2px,color:#1a1a1a
+```
 🖥️ Ekran Vitrini
 1️⃣ Ana Ekran & İlaç Yönetimi (Form1)
 Uygulama başlatıldığında veritabanındaki tüm ilaçlar otomatik listelenir. Tablodan seçilen herhangi bir satır (CellClick), düzenleme kutularına anında aktarılır.
